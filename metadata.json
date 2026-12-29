@@ -1,0 +1,6 @@
+{
+  "name": "SentinelMesh — Agentic AI Security Showcase",
+  "description": "Public engineering showcase for an Agentic AI security platform with interactive synthetic incident simulation, telemetry investigation workflows, and a customizable IP-safe GitHub repository template exporter.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
