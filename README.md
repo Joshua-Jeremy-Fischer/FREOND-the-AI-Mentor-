@@ -33,15 +33,14 @@ Built to turn passive reading into live bidirectional voice coaching, realistic 
 
 ## 🎬 Showcase Video
 
-> [!NOTE]
-> **Demo Roleplay Disclaimer:** During the live voice mentoring walkthrough in this video, I **intentionally played the role of a beginner and gave flawed security answers on purpose** (such as confusing MITRE ATT&CK with MITRE ATLAS or saying *"I'd just give the agent all the data"*). This was done strictly to demonstrate how **Freond** pushes back, corrects misconceptions in real time, and refuses to behave like an overly agreeable chatbot — it does **not** reflect my actual cybersecurity knowledge level.
-
 <!--
 ================================================================================
 SHOWCASE VIDEO EMBED SLOT — Drag & drop C:\Users\joshf\Videos\Freond-Showcase-Final.mp4
 directly right below this comment on GitHub!
 ================================================================================
 -->
+
+<sub>*Disclaimer: This video is a scripted/roleplayed showcase — during the live mentoring demo, I intentionally played a beginner and gave flawed security answers on purpose to demonstrate how Freond pushes back and corrects misconceptions in real time. It does not reflect my actual cybersecurity knowledge level.*</sub>
 
 | Planned Chapter | Live Demonstration Focus |
 | --- | --- |
