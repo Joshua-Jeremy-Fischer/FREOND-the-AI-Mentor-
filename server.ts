@@ -600,7 +600,9 @@ async function startServer(): Promise<void> {
   const port = Number(process.env.PORT) || 3000;
   const host =
     process.env.HOST ||
-    (process.env.K_SERVICE || process.env.NODE_ENV === 'production' ? '0.0.0.0' : '127.0.0.1');
+    (process.env.K_SERVICE || process.env.APP_URL || process.env.NODE_ENV === 'production'
+      ? '0.0.0.0'
+      : '127.0.0.1');
   server.listen(port, host, () => {
     console.log(`Freond server running on http://${host}:${port}`);
   });
