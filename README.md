@@ -33,15 +33,11 @@ Built to turn passive reading into live bidirectional voice coaching, realistic 
 
 ## 🎬 Showcase Video
 
-<!--
-================================================================================
-SHOWCASE VIDEO EMBED SLOT — Drag & drop C:\Users\joshf\Videos\Freond-Showcase-Final.mp4
-directly right below this comment on GitHub!
-================================================================================
--->
 
-<sub>*Disclaimer: This video is a scripted/roleplayed showcase — during the live mentoring demo, I intentionally played a beginner and gave flawed security answers on purpose to demonstrate how Freond pushes back and corrects misconceptions in real time. It does not reflect my actual cybersecurity knowledge level.*</sub>
+https://github.com/user-attachments/assets/e0b42ecb-1020-4359-860b-55b42caa15c8
 
+
+ 
 | Planned Chapter | Live Demonstration Focus |
 | --- | --- |
 | **01. Mode & Voice Setup** | Opening the AI Voice Mentor panel, selecting **AI Security Mentor**, **Mock Interview**, or **Red-Team Drill**, choosing one of 5 Gemini Live voices (`Zephyr`, `Puck`, `Kore`, `Fenrir`, `Charon`), and configuring microphone input. |
