@@ -31,24 +31,15 @@ Built to turn passive reading into live bidirectional voice coaching, realistic 
 
 ---
 
-## 🎬 Showcase Video (Planned)
+## 🎬 Showcase Video
 
-> [!IMPORTANT]
-> **An end-to-end Showcase Video demonstrating Freond live is currently planned and will be embedded right here.**
->
-> The recording will walk through real-time bidirectional voice coaching (English & German), switching between **AI Security Mentor**, **Mock Interview**, and **Red-Team Drill** modes, Freond catching and correcting security myths live, and investigating & containing a synthetic Agentic AI incident in the **Incident Lab**.
+> [!NOTE]
+> **Demo Roleplay Disclaimer:** During the live voice mentoring walkthrough in this video, I **intentionally played the role of a beginner and gave flawed security answers on purpose** (such as confusing MITRE ATT&CK with MITRE ATLAS or saying *"I'd just give the agent all the data"*). This was done strictly to demonstrate how **Freond** pushes back, corrects misconceptions in real time, and refuses to behave like an overly agreeable chatbot — it does **not** reflect my actual cybersecurity knowledge level.
 
 <!--
 ================================================================================
-SHOWCASE VIDEO EMBED SLOT — Replace the note above once recorded:
-
-Option A (Native GitHub Video — Recommended):
-  1. Edit README.md directly on GitHub.
-  2. Drag & drop your .mp4 / .mov recording into this section.
-  3. GitHub automatically hosts it as an embedded playable video!
-
-Option B (YouTube / Loom Thumbnail Link):
-  [![Watch the Freond Showcase Video](./assets/freond-hero.jpg)](https://youtu.be/YOUR_VIDEO_ID)
+SHOWCASE VIDEO EMBED SLOT — Drag & drop C:\Users\joshf\Videos\Freond-Showcase-Final.mp4
+directly right below this comment on GitHub!
 ================================================================================
 -->
 
