@@ -318,7 +318,7 @@ export const INCIDENT_SCENARIOS: IncidentScenario[] = [
             synthetic: true,
             simulated_action: 'revoke_scoped_agent_token',
             agent_id: 'agent-triage-04',
-            token_jti: 'jti_synth_77a91c',
+            token_jti: 'fixture-jti',
             loop_terminated: true,
           },
         },
@@ -473,7 +473,7 @@ export const INCIDENT_SCENARIOS: IncidentScenario[] = [
         affectedNodeId: 'node-mcp-broker',
         payload: {
           synthetic: true,
-          credential_alias: 'mcp_cred_synth_staging_02',
+          credential_alias: 'fixture-alias',
           expected_scope: 'repo:tenant-alpha-synth:read',
           observed_scope: 'repo:*:read_write',
           drift_age_hours: 14,
